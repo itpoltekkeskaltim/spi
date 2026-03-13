@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pusat Dokumen - SPI Poltekkes Kaltim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        :root { --kemenkes-green: #00A651; --kemenkes-blue: #0054A6; }
+        .bg-gradient-custom { background: linear-gradient(45deg, var(--kemenkes-blue), var(--kemenkes-green)); }
+        .btn-download { background-color: var(--kemenkes-green); color: white; border: none; }
+        .btn-download:hover { background-color: #008441; color: white; }
+        .badge-sop { background-color: #e9ecef; color: #495057; border: 1px solid #dee2e6; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SPI POLTEKKES KALTIM</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profil.html">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="dokumen.html">Dokumen</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-gradient-custom text-white py-5 shadow-sm">
+        <div class="container text-center">
+            <h1 class="fw-bold"><i class="bi bi-file-earmark-arrow-down"></i> Pusat Dokumen & Instrumen</h1>
+            <p>Unduh pedoman, SOP, dan formulir pengawasan internal di sini.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row mb-4">
+            <div class="col-md-6 mx-auto">
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Cari nama dokumen...">
+                    <button class="btn btn-outline-secondary" type="button"><i class="bi bi-search"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-3 mb-4">
+                <div class="list-group shadow-sm">
+                    <a href="#sop" class="list-group-item list-group-item-action active bg-dark border-dark">Semua Kategori</a>
+                    <a href="#sop" class="list-group-item list-group-item-action">SOP Pengawasan</a>
+                    <a href="#kuesioner" class="list-group-item list-group-item-action">Kuesioner Audit</a>
+                    <a href="#peraturan" class="list-group-item list-group-item-action">Peraturan & Kebijakan</a>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <div class="table-responsive bg-white p-4 border rounded shadow-sm">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Nama Dokumen</th>
+                                <th class="text-center">Kategori</th>
+                                <th class="text-center">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <h6 class="mb-0">SOP Audit Operasional Pendidikan</h6>
+                                    <small class="text-muted">PDF (1.2 MB) | Diperbarui: 2026</small>
+                                </td>
+                                <td class="text-center"><span class="badge badge-sop">SOP</span></td>
+                                <td class="text-center">
+                                    <a href="docs/sop-audit-2026.pdf" class="btn btn-download btn-sm"><i class="bi bi-download"></i> Unduh</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <h6 class="mb-0">Instrumen Kuesioner Kepuasan Unit Kerja</h6>
+                                    <small class="text-muted">DOCX (500 KB)</small>
+                                </td>
+                                <td class="text-center"><span class="badge badge-sop">Kuesioner</span></td>
+                                <td class="text-center">
+                                    <a href="docs/kuesioner-spi.docx" class="btn btn-download btn-sm"><i class="bi bi-download"></i> Unduh</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <h6 class="mb-0">Pedoman Pelaksanaan Whistleblowing System</h6>
+                                    <small class="text-muted">PDF (2.5 MB)</small>
+                                </td>
+                                <td class="text-center"><span class="badge badge-sop">Kebijakan</span></td>
+                                <td class="text-center">
+                                    <a href="docs/pedoman-wbs.pdf" class="btn btn-download btn-sm"><i class="bi bi-download"></i> Unduh</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <p class="mb-0 small">&copy; 2026 SPI Poltekkes Kemenkes Kalimantan Timur</p>
+    </footer>
+
+</body>
+</html>
